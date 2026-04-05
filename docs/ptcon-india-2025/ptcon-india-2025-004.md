@@ -1,4 +1,4 @@
-# PyTorch Day India 2026：P04：无处不在的AI平台——来自Linux的教训与PyTorch的愿景
+# 004：无处不在的AI平台——来自Linux的教训与PyTorch的愿景
 
 ![](img/bda243170091a1ee7208b53f4c9969cc_1.png)
 

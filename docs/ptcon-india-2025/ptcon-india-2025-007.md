@@ -1,4 +1,4 @@
-# PyTorch Day India 2026：P07：为什么语音识别正成为一个LLM问题
+# 007：为什么语音识别正成为一个LLM问题
 
 ![](img/5cefb5d9aa92944f7b2c3b5bdb71add7_0.png)
 

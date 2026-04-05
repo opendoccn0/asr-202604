@@ -1,4 +1,4 @@
-# PyTorch 新设备支持：P10：通过 OpenReg 为 PyTorch 启用新设备
+# 010：通过 OpenReg 为 PyTorch 启用新设备
 
 ![](img/f423dc49a5214680cd0c458be0df3dd7_0.png)
 

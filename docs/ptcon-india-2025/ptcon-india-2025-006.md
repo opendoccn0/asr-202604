@@ -1,4 +1,4 @@
-# PyTorch 专家混合模型训练教程：P06：高性能MoE训练在PyTorch
+# 006：高性能MoE训练在PyTorch
 
 ![](img/ad535039017ae67c6b079c15ee2c91fa_0.png)
 
