@@ -1,4 +1,4 @@
-# SwiftUI 开发 iOS 应用：第 17 讲：Actor、MainActor、手势与布局
+# 017：Actor、MainActor、手势与布局
 
 ![](img/dc38de7defdf726ad9690d3edf071a71_1.png)
 

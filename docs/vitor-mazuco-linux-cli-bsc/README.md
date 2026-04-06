@@ -1,1 +1,1 @@
-# VitorMazuco Linux 命令行笔记
+# VitorMazuco Linux 命令行基础笔记

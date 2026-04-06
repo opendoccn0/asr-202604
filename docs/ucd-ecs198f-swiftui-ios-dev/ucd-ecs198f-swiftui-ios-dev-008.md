@@ -1,4 +1,4 @@
-# 使用SwiftUI开发iOS：第8讲：LazyGrid、视图过渡与动画
+# 008：LazyGrid、视图过渡与动画
 
 ![](img/72ed7edbcb2a8518c041f0069b3a8b51_0.png)
 
